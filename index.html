@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>little bluecart</title>
+    <link rel="stylesheet" href="images/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,80₀;1,9₀₀&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <div class="header">
+
+    <div class="container">
+    <div class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="logo.png" alt="logo"></a>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for products..." id="searchInput">
+        </div>
+        <nav>
+            <ul id="MenuItems">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Product.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="account.html">Account</a></li>
+                <li>
+                    <a href="Cart.html">
+                        <img src="images/trolly_64.jpg" class="cart-icon">
+                        <img src="images/menu_64.png" class="menu-icon" onclick="menuToggle()">
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+<div class="row">
+    <div class="col-2">
+        <h1>Give your Workout <br>A New Style!</h1>
+        <p>Success isn't always greatness.its about consistency.Consistent <br> hard work gains success.Greatness will come.</p>
+        <a href="Product.html" class="btn">Explore Now &#8594;</a>
+    </div>
+    <div class="col-2">
+        <img src="images/Players3.png" width="100%" alt="Player">
+    </div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="categories">
+    <div class="row">
+        <div class="col-3">
+            <img src="images/blue t shirt.avif" alt="Category 1" width="100%">
+        </div>
+        <div class="col-3">
+            <img src="images/TencelShirt_ClassicBlue_Aug23_3.webp" alt="Category 2" width="100%">
+        </div>
+        <div class="col-3">
+            <img src="images/girl t shirt 2.jpg" alt="Category 3" width="100%">
+        </div>
+    </div>
+</div>
+</div>
+<div class="small-container">
+   <h2 class="title">Featured Products</h2>
+   <div class="row">
+    <div class="col-4">
+        <img src="images/trackpants.avif" alt="Blue Track Pants">
+        <h4>Blue Track Pants</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹1,299</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/SS26-FL-R1-DressRucci-Desktop.webp" alt="Mens Loafers">
+        <h4>Premium Mens Loafers</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹1,599</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/ladies-2-piece-night-suits-2.jpg" alt="Ladies Night Suit">
+        <h4>Ladies Night Suit Set</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹1,899</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/pace-combed-cotton-t-shirt-midnight-blue-lookshot-2.webp" alt="Men T-Shirt">
+        <h4>Premium Cotton T-Shirt</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹999</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    </div>
+
+<h2 class="title">Latest Products</h2>
+<div class="row">
+    <div class="col-4">
+        <img src="images/watch girls.jpg" alt="Women Watch">
+        <h4>Elegant Women Watch</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹1,999</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/socks.webp" alt="Puma Ankle Socks">
+        <h4>Puma Ankle Socks (Pack of 3)</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹699</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/pngtree-running-and-sports-shoes-image_15805712.jpg" alt="Ladies Running Shoes">
+        <h4>Ladies Running Sports Shoes</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹1,799</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/night dress.webp" alt="Women Night Suit">
+        <h4>Comfortable Night Wear Suit</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹1,499</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    </div>
+
+<h2 class="title">Trending Now</h2>
+<div class="row">
+    <div class="col-4">
+        <img src="images/puma ankle.avif" alt="Puma Premium Socks">
+        <h4>Puma Premium Ankle Socks - Red</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹549</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/watch.jpg" alt="Premium Dress Watch">
+        <h4>Premium Dress Watch - Gold Edition</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+        <p>₹2,199</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/TencelShirt_ClassicBlue_Aug23_3.webp" alt="Eco Tencel T-Shirt">
+        <h4>Eco-Friendly Tencel T-Shirt - Black</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹1,299</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/socks.webp" alt="Comfort Wear Socks">
+        <h4>Comfort Wear Socks Bundle - Multi Pack</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+        <p>₹449</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    </div>
+
+<h2 class="title">Best Sellers</h2>
+<div class="row">
+    <div class="col-4">
+        <img src="images/trackpants.avif" alt="Casual Track Pants">
+        <h4>Casual Track Pants - Green</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+        <p>₹1,099</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/TencelShirt_ClassicBlue_Aug23_3.webp" alt="Casual T-Shirt">
+        <h4>Casual Comfort T-Shirt - Navy</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹799</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/night dress.webp" alt="Cotton Night Suit">
+        <h4>Pure Cotton Night Suit - Pink</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <p>₹1,199</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    <div class="col-4">
+        <img src="images/watch.jpg" alt="Premium Watch">
+        <h4>Premium Casual Watch - Silver</h4>
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+        <p>₹1,499</p>
+        <div class="product-actions">
+            <button class="add-btn">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" onclick="toggleWishlist(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+    </div>
+    </div>
+</div>
+<div class="offer">
+    <div class="small-container">
+        <div class="row">
+            <div class="col-2">
+               <img src="images/fastrack.webp">
+            </div>
+            <div class="col-2">
+        <p>Exclusively Available on Little Blue Cart</p>
+             <h1>Fastrack Watch</h1>
+              <small>Fastrack is a brand that offers a wide range of stylish and affordable watches for men and women Good.</small>
+              <a href=""class="btn">Buy Now &#8594;</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="testimonial">
+    <div class="small-container">
+        <div class="row">
+            <div class="col-3">
+                <i class="fa fa-quote-left"></i>
+             <p>Great shopping experience! The website is user-friendly, and the product selection is fantastic. I found exactly what I was looking for, and the checkout process was smooth. Highly recommend!</p>
+                <div class="rating">
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-regular fa-star"></i>
+            </div>
+            <img src="images/download (1).jpg">
+            <h3> Sean Parker</h3>
+         </div>
+             <div class="col-3">
+                <i class="fa fa-quote-left"></i>
+             <p>Great shopping experience! The website is user-friendly, and the product selection is fantastic. I found exactly what I was looking for, and the checkout process was smooth. Highly recommend!</p>
+                <div class="rating">
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-regular fa-star"></i>
+            </div>
+            <img src="images/anirban d.jpg">
+            <h3>Mike Smith </h3>
+         </div>
+            <div class="col-3">
+                <i class="fa fa-quote-left"></i>
+             <p>Great shopping experience! The website is user-friendly, and the product selection is fantastic. I found exactly what I was looking for, and the checkout process was smooth. Highly recommend!</p>
+                <div class="rating">
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-regular fa-star"></i>
+            </div>
+            <img src="images/women.jpg">
+            <h3>Mabel Joe </h3>
+         </div>
+     </div>
+   </div>
+</div>
+<div class="brands">
+    <div class="small-container">
+        <div class="row">
+            <div class="col-5">
+                <img src="images/polo_small.png">
+            </div>
+            <div class="col-5">
+                <img src="images/oppo_small.png">
+            </div>
+            <div class="col-5">
+                <img src="images/raymond_small.png">
+            </div>
+            <div class="col-5">
+                <img src="images/levis_extra_tiny.png">
+            </div>
+            <div class="col-5">
+                <img src="images/philips_small.png">
+            </div>
+            <div class="col-5">
+                <img src="images/cocacola_small.png">
+           </div>
+           <div class="col-5">
+                <img src="images/paypal_small.png">
+    </div>
+
+</div></div>
+
+<div class="newsletter-section">
+    <div class="small-container">
+        <h2>Subscribe to Our Newsletters</h2>
+        <p>Be the first to know about new collections and exclusive offers!</p>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button class="btn">Subscribe</button>
+        </div>
+    </div>
+</div>
+<div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download Our App</h3>
+                <p>Download App for Android and ios mobile phone.</p>
+                <div class="app-logo">
+                    <img src="images/googleplay_tiny.png">
+                    <img src="images/phonepe_tiny.png">
+                </div>
+                
+             </div>
+             <div class="footer-col-2">
+                <p>Our Purpose Is To Sustainably make the pleasure and benefits of shopping available to the many.</p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                   <li>Coupons</li>
+                   <li>Blog Post</li>
+                   <li>Return Policy</li>
+                   <li>Join Affiliate</li>
+               </ul>
+             </div>
+             <div class="footer-col-4">
+               <h3>Follow Us</h3>
+               <ul>
+                  <li>Facebook</li>
+                  <li>Twitter</li>
+                  <li>Instagram</li>
+                  <li>Youtube</li>
+            
+                </ul>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <p class="copyright">Copyright 2020 - Easy Tutorials</p>
+</div>
+<script>
+    var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+    function menuToggle(){
+        if(MenuItems.style.maxHeight == "0px"){
+            MenuItems.style.maxHeight = "200px";
+        }
+        else{
+            MenuItems.style.maxHeight = "0px";
+        }
+    }
+    
+    // Wishlist functionality
+    function toggleWishlist(btn) {
+        const icon = btn.querySelector('i');
+        if (icon.classList.contains('fa-regular')) {
+            icon.classList.remove('fa-regular');
+            icon.classList.add('fa-solid');
+            btn.style.color = '#ff523b';
+            btn.style.borderColor = '#ff523b';
+            alert('Added to Wishlist!');
+        } else {
+            icon.classList.remove('fa-solid');
+            icon.classList.add('fa-regular');
+            btn.style.color = '';
+            btn.style.borderColor = '';
+            alert('Removed from Wishlist!');
+        }
+    }
+    
+    // Search functionality
+    document.getElementById('searchInput')?.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            alert('Search for: ' + this.value);
+        }
+    });
+</script>
+</body>
+</html>
